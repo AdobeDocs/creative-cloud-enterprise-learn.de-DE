@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Lerne, wie du einem ganzen Foto-Shooting einen einheitlichen Look verleihst, ohne jedes Bild einzeln bearbeiten zu müssen. In diesem Tutorial lernst du, wie du in Lightroom eine Farbvorgabe erstellst und diese Farbkorrektur auf mehrere Bilder gleichzeitig anwendest - mit Massenaktionen auf dem Firefly. Ihre Dateien werden im selben Format und in denselben Pixelmaßen wiedergegeben wie die Originale. Sehen Sie sich das Tutorial an und probieren Sie es bei Ihrem nächsten Shooting aus.
 
->[!VIDEO](https://video.tv.adobe.com/v/3506009?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506018?captions=ger&quality=12&learn=on&hidetitle=true)

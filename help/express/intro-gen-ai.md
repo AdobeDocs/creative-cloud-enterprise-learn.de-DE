@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Erfahrt mehr über die neuen Funktionen der Generation KI in der Adobe Expreß. Mithilfe einer Textaufforderung können Sie ganz einfach Designs und Vorlagen erstellen, Elemente zu Bildern hinzufügen und Spezialeffekte auf Text anwenden.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427018?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506221?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

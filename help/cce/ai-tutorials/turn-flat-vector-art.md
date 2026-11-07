@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Muster müssen nicht für jedes zu liefernde Dokument von Hand neu erstellt werden. Erstellt nahtlose Vektormuster in wenigen Minuten statt Stunden. In diesem Tutorial lernst du, wie du in Illustrator mit &quot;Text zu Muster&quot; verschiedene Optionen ausprobieren, eigene Branding-Elemente zur Wiederholung hinzufügen und das Muster für verschiedene Anwendungen skalieren kannst, ohne das Layout zu ändern. Gestalte dann drei Farbvarianten aus einem vollständig editierbaren Design - für Verpackungen, Textilien oder Displays.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505925?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505935?captions=ger&quality=12&learn=on&hidetitle=true)

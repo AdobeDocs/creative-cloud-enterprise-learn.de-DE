@@ -14,4 +14,4 @@ ht-degree: 0%
 
 In diesem Tutorial zeigt die Creative Technologin Mary Poplin, wie Sie aus einer Kurzbeschreibung und ein paar Verweisen Storyboard-Rahmen machen, Kurzbewegungstests generieren und zwei Richtungen nebeneinander vergleichen können, sodass Sie die Richtung auswählen können, die sich lohnt, produziert zu werden. Sehen Sie sich das Tutorial an und probieren Sie es in Firefly Boards für Ihren nächsten Videobeitrag aus.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505948?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505983?captions=ger&quality=12&learn=on&hidetitle=true)

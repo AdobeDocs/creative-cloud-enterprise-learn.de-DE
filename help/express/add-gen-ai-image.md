@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Entdecke, wie du deinen Kreativprojekten generative KI-Bilder auf Basis von Adobe Firefly hinzufügst. Personalisiere deine Inhalte, indem du Bilder generierst, die auf Textaufforderungen basieren und Optionen für verschiedene Stile und Inhaltstypen bieten.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426933?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506255?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

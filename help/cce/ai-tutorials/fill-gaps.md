@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Dein B-Roll ist ein paar Sekunden kurz und das Shooting ist vorbei. Was nun? Erfahre, wie du mit &quot;Generative Extend&quot; in Premiere Pro aus einem bereits vorhandenen Clip zusätzliches Filmmaterial generieren kannst, um den Schnitt genau dort zu gestalten, wo du ihn brauchst.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505947?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505974?captions=ger&quality=12&learn=on&hidetitle=true)

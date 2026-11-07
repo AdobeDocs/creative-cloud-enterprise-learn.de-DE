@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Lerne, wie du Projekte im PNG-, JPEG- oder PDF-Format herunterladen und teilen kannst. Erstelle Web-Projekte mit Publish, und generiere einen Link für den direkten Zugriff auf deine Social-Media-Projekte. Oder terminiere und teile Medieninhalte direkt auf Social-Media-Plattformen. Du kannst Posts für jede Plattform individuell gestalten.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426936?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506169?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Lerne, wie du in Premiere Pro einen Rohschnitt aus Interviews und B-Roll-Material erstellen kannst, ohne jeden Clip einzeln zu scrubben. Erfahre, wie du bei der textbasierten Bearbeitung Dialoge aus einem Transkript auswählen kannst und wie Media Intelligence B-Roll findet, indem es beschreibt, was auf dem Bildschirm zu sehen ist, wie z. B. &quot;Hände malen ein Wandgemälde&quot;. Du entscheidest immer noch, was bleibt, wo es geschnitten wird und wie sich die Geschichte anfühlt.
 
->[!VIDEO](https://video.tv.adobe.com/v/3506011?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506028?captions=ger&quality=12&learn=on&hidetitle=true)

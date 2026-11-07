@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Erfahren Sie, wie Sie bestimmte Bereiche Ihrer Bilder löschen können. Alternativ können Sie das Werkzeug &quot;Wiederherstellen&quot; verwenden, um Teile Ihres Bildes wiederherzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427019?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506187?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 
