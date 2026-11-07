@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Erfahre, wie du mit einer Schnellaktion den Hintergrund aus einem Bild entfernst. Nachdem du den Hintergrund entfernt hast, kannst du dein Bild herunterladen und für verschiedene Zwecke verwenden.
 
->[!VIDEO](https://video.tv.adobe.com/v/3420220?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506220?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

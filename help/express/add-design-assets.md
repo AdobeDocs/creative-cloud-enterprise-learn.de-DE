@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Erfahre, wie du Design-Elemente zu deinen Projekten hinzufügst, um sie attraktiver und ansprechender zu machen. Es gibt vier Elementtypen: Design-Elemente, Hintergründe, Formen und Symbole. Für jeden Elementtyp stehen Hunderte verschiedene Komponenten zur Auswahl. Jedes Element ist professionell gestaltet und kann sofort zu Projekten hinzugefügt werden.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426935?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506160?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Lernen Sie, wie Sie Vorlagen in einer Corporate Identity oder einer Bibliothek für Ihr Team speichern und freigeben.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427098?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506268?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

@@ -33,4 +33,4 @@ ht-degree: 0%
 
 Aktualisieren Sie schnell ein statisches Grafikbild, indem Sie Elemente mithilfe der generativen Füllung ersetzen, Text ändern, indem Sie die Schriftart und Farbe abgleichen, und den Hintergrund neuer Bilder entfernen. Auf diese Weise lassen sich grafische Assets wie Finanzierungsrunden schnell und einfach wiederverwenden.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427116?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506349?captions=ger&quality=12&learn=on&hidetitle=true)

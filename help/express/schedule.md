@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Plane Social-Media-Posts für Instagram, Facebook, Twitter, Pinterest und LinkedIn. Sie können für jede Plattform bestimmte Eigenschaften auswählen. Beispielsweise können Sie in Instagram auswählen, ob Ihr Inhalt ein Beitrag, eine Story oder ein Demo-Clip sein soll.
 
->[!VIDEO](https://video.tv.adobe.com/v/3420242?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506304?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

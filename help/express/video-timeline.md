@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Erfahren Sie mehr über die Zeitleiste, in der Sie Videoobjekte wie Videos, Bilder, Text und Grafiken in Ihrem Projekt anordnen und bearbeiten. Die Zeitleiste ist eine Darstellung der Objekte und der Reihenfolge der Objekte, aus denen sich ein Video zusammensetzt.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427090?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506196?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

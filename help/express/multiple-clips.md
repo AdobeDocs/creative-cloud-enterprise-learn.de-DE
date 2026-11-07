@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Erfahren Sie, wie Sie neue Videoclips zum Schnittfenster hinzufügen, ihre Länge anpassen, Überblendungen hinzufügen und Clips teilen, um neue Szenen zu erstellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427091?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506277?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

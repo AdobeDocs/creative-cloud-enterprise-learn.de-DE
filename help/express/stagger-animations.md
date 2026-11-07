@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Lerne, wie du Animationen zeitlich versetzen kannst, um die Aufmerksamkeit der Betrachter auf sich zu ziehen. Passen Sie das Timing verschiedener Elemente an, um das Lesen der Nachricht zu erleichtern.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426981?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506260?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

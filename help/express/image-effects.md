@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Lernen Sie die verschiedenen Methoden kennen, mit denen Sie Bilder und Bildeffekte zu Ihren kreativen Projekten hinzufügen können. Ersetze ein Template durch eine geeignete Adobe Stock-Grafik. Mithilfe des Bedienfelds &quot;Ebenen&quot; können Sie Ebenen neu anordnen, nach neuen Bildern suchen und den Zuschnitt ändern. Da das Zuschneiden verlustfrei ist, kannst du die Form des Zuschnitts jederzeit ändern.
 
->[!VIDEO](https://video.tv.adobe.com/v/3420226?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506232?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

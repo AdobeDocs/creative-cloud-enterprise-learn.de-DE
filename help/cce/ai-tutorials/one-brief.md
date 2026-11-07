@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Erfahre, wie du einen kreativen Briefing in ein gemeinsames Board mit starken visuellen Richtungen verwandelst, mit generativen Tools, die die Arbeit erledigen und du den Anruf tätigen kannst. Die Kreativtechnologin Mary Poplin zeigt, wie man mit Firefly Boards Skizzen und Referenzen einsetzt, Optionen generiert, Ideen redigiert und sich auf die verteidigungswürdigen zwei oder drei Richtungen beschränkt.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505927?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505955?captions=ger&quality=12&learn=on&hidetitle=true)

@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Entdecken Sie die Startseite , damit Sie einfach innerhalb der App navigieren können. Erfahren Sie mehr über Schnellaktionen, Vorlagen, saisonale Designs, Marken, Bibliotheken, Zeitplaner, Tutorials und mehr.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426924?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506358?captions=ger&quality=12&learn=on&hidetitle=true)
 
 ## Weitere Videos dieser Serie
 

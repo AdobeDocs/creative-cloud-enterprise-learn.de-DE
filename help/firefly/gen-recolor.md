@@ -38,4 +38,4 @@ Erfahren Sie, wie Sie sofort verschiedene Farbvariationen für Ihre Produktverpa
 
 <br> 
 
->[!VIDEO](https://video.tv.adobe.com/v/3427610?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506097?captions=ger&quality=12&learn=on&hidetitle=true)

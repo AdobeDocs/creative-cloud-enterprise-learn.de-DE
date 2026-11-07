@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Lerne, wie du in Illustrator ein nahtloses Branding-Muster erstellst, ohne jede Wiederholung von Hand prüfen zu müssen. Erfahre, wie &quot;Muster generieren&quot; einen Ausgangspunkt erstellt, wie du dein eigenes Logo-Symbol auf der Kachel platzierst und wie du die Wiederholung für Verpackungen, Prototypen und Event-Hintergründe skalierst. Bei der Funktion &quot;Generative Recolor&quot; werden außerdem drei Farbkombinationen aus einem vollständig editierbaren Design erstellt.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505924?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505944?captions=ger&quality=12&learn=on&hidetitle=true)
