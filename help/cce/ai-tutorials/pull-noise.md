@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Das Interview mit dem stürmischen Dach ist schwer zu hören. Du musst es nicht schneiden. Lerne, wie du mit KI-gestützten Tools im Bedienfeld &quot;Essential Sound&quot; von Premiere Pro im Wind aufgezeichnete Interview-Audiodateien retten kannst. Ziehe die Stimme vorwärts, und reduziere den Hintergrund-Rauschen. Verbessere die Sprachspur. Beende die Bearbeitung mit dem Clip, den du hast.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508131?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508149?captions=ger&quality=12&learn=on&hidetitle=true)
