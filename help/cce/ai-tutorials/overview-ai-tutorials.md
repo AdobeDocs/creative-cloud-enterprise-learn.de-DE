@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: 055ac3bad810a31a979a88d730e044dcda3241b7
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '353'
 ht-degree: 0%
 ---
 # Creative Cloud für Unternehmen - KI-Tutorials.
@@ -39,8 +39,13 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="Von der Skizze zum sauberen, editierbaren Vektor." src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>Von der Skizze zum sauberen, bearbeitbaren Vektor</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie eine grobe Skizze in Illustrator in eine bearbeitbare Vektorgrafik umwandeln</em>
     <br>
   </td>
   <td>
