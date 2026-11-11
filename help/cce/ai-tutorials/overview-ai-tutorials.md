@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 055ac3bad810a31a979a88d730e044dcda3241b7
+source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '383'
 ht-degree: 0%
 ---
 # Creative Cloud für Unternehmen - KI-Tutorials.
@@ -149,14 +149,19 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
       <img alt="Schneller zum Rohschnitt" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>Schneller zum Rohschnitt</strong></a>
+   <a href="rough-cut.md"><strong>Schneller zum Rohschnitt</strong></a>
     </div>
     <em>Erfahren Sie, wie Sie in Premiere einen Rohschnitt aus Interviews und B-Roll-Material erstellen können, ohne jeden Clip zu scrubben</em>
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="Abgleichen von Farben in mehreren Aufnahmen - keine Farbräder erforderlich" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>Farben in mehreren Aufnahmen abgleichen - keine Farbräder erforderlich</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie unterschiedlich beleuchtete Aufnahmen so aussehen lassen, als gehörten sie zu derselben Bearbeitung</em>
     <br>
   </td>
   <td>
