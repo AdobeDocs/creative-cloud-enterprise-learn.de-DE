@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
 workflow-type: tm+mt
-source-wordcount: '990'
+source-wordcount: '1000'
 ht-degree: 3%
 ---
 
@@ -32,6 +32,7 @@ ht-degree: 3%
     + [Fülle Lücken in deinem Schnitt: B-Roll-, Audio- und Clip-Clips, die zu früh enden](cce/ai-tutorials/fill-gaps.md)
     + [Schneller zum Rohschnitt](cce/ai-tutorials/rough-cut.md)
     + [Abgleichen von Farben in mehreren Aufnahmen - keine Farbräder erforderlich](cce/ai-tutorials/match-color.md)
+    + [Neu in Adobe Premiere: Dialoge, Hintergrundgeräusche und Rauschen aufteilen.](cce/ai-tutorials/pull-noise.md)
   + Tutorials {#ccetutorials}
     + [Acrobat für Content-Ersteller](cce/acrobat-content-creators.md)
     + [Verbessern von CC-Workflows mit CC Libraries](cce/cc-workflows-cc-libraries.md)
@@ -123,7 +124,7 @@ ht-degree: 3%
   + [Übersicht](firefly/overview-firefly.md)
   + Tutorials {#firefly-tutorials}
     + [Übersicht über  [!DNL Adobe Firefly]](firefly/overview-of-firefly.md)
-    + [&#x200B; [!DNL Adobe Firefly] entdecken](firefly/discover.md)
+    + [ [!DNL Adobe Firefly] entdecken](firefly/discover.md)
     + [Ideen schneller umsetzen.](firefly/accelerate-ideas.md)
     + [Wiederverwendbare Szenen für Merchandise erstellen](firefly/reusable-scenes.md)
     + [Erstellen eines benutzerdefinierten Modells](firefly/custom-model.md)
@@ -143,7 +144,7 @@ ht-degree: 3%
     + {hide-from-toc}[Vorabvisualisierung von Fotoshootings](firefly/photoshoot-pre-visualization.md)
     + {hide-from-toc}[Produktideen ohne Meetings, Marker und Mockups erkunden](firefly/explore-product-ideas.md)
     + {hide-from-toc}[Ein Wort in eine freigegebene kreative Vision umwandeln](firefly/creative-vision.md)
-    + {hide-from-toc}[Ausrichten vor der Kamera &#x200B;](firefly/align-camera-roll.md)
+    + {hide-from-toc}[Ausrichten vor der Kamera ](firefly/align-camera-roll.md)
   + {hide-from-toc} Graf-Tutorials {#firefly-graph}
     + {hide-from-toc}[Übersicht über den Adobe Firefly-Graf](firefly/graph/overview-firefly-graph.md)
     + {hide-from-toc}[Was ist Firefly Graph?](firefly/graph/what-is-firefly-graph.md)
@@ -178,7 +179,7 @@ ht-degree: 3%
       + {hide-from-toc}[Generierung von Porträtfotos](firefly/graph/templates/headshots-generation.md)
   + Webinare {#firefly-webinars}
     + [Mit Adobe Firefly experimentieren](firefly/webinar-experimenting.md)
-    + [Denk laut nach: Setze deine Ideen in professionelle Visuals um.](https://experienceleague.adobe.com/de/on-demand-events/turn-ideas-into-striking-visuals)
+    + [Denk laut nach: Setze deine Ideen in professionelle Visuals um.](https://experienceleague.adobe.com/en/on-demand-events/turn-ideas-into-striking-visuals)
 + [!DNL Adobe Stock] {#stockoverview}
   + [Übersicht](stock/overview-stock.md)
   + Tutorials {#stocktutorials}
