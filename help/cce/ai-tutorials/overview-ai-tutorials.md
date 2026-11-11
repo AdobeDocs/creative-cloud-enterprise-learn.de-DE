@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
+source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Creative Cloud für Unternehmen - KI-Tutorials.
@@ -118,8 +118,13 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="Fotos mit Generierungswerkzeugen optimieren." src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>Bereinigen und Anpassen eines Bildes mit generativen Tools</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie die Erweiterungen "Generative Erweiterung" und "Generative Füllung" verwenden können, um Ihre Ideen zu verbessern</em>
     <br>
   </td>
   <td>
