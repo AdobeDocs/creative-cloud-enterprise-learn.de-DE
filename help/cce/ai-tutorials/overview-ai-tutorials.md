@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # Creative Cloud für Unternehmen - KI-Tutorials.
@@ -49,8 +49,13 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="Vektorgrafiken in ein InDesign-Layout verschieben und für die Weitergabe verpacken" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>Vektorgrafiken in ein InDesign-Layout verschieben und für die Übergabe verpacken</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie ein Drucklayout überprüfen, indem Sie den AI-Assistenten in InDesign </em> fragen.
     <br>
   </td>
 </tr>
