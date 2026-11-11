@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Druckerfähige Dateien bedeuten viel, um Folgendes zu verfolgen: Verknüpfungen, Anschnitte, Schriftarten und Übersatztext. Erfahren Sie, wie Sie ein Drucklayout auf Anschnitt, Übersatztext und fehlende Schriftarten oder Verknüpfungen überprüfen und Korrekturen vornehmen können, indem Sie den AI-Assistenten in InDesign fragen. Überprüfen Sie dann in Preflight und verpacken Sie alles für die Übergabe.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508161?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508186?captions=ger&quality=12&learn=on&hidetitle=true)

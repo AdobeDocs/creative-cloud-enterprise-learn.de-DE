@@ -16,4 +16,4 @@ Dein Team mag das Foto, aber es hat einen falschen Hintergrund. Lerne, wie du in
 
 In diesem Tutorial lernst du, wie du mit &quot;Generatives Erweitern&quot; und &quot;Generatives Füllen&quot; eine Szene erweiterst und eine gesperrte Person in das Sichtfeld bringst. Anschließend erfährst du, wie eine Ebenenmaske die Originalpixel dort wiederherstellt, wo du sie brauchst.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508168?captions=ger&quality=12&learn=on&hidetitle=true)
