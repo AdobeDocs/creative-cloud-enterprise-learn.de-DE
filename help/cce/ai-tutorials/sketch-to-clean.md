@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Lerne, wie du in Illustrator aus einer groben Skizze editierbare Vektorgrafiken machst, ohne jede Form von Hand erstellen zu müssen. Erfahre, wie Concept to Vector eine Bergskizze interpretiert, das Ergebnis mit dem Direktauswahl-Werkzeug korrigiert und wie du mit der Funktion &quot;Generative Recolor&quot; die Farboptionen für eine Outdoor-Werbekampagne ausprobierst, während du gleichzeitig die volle Kontrolle über das Design hast.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508126?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508138?captions=ger&quality=12&learn=on&hidetitle=true)
