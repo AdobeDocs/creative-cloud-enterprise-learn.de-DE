@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Erfahre, wie du in Premiere im Farbmodus Fotos mit unterschiedlicher Beleuchtung so gestaltest, als gehörten sie in dieselbe Bearbeitung. Lerne, wie du eine Aufnahme ausbalancieren, die Note auf ähnliche Clips kopieren und eine bestimmte Farbe, wie das Blau eines Pools, feinabstimmen kannst, damit deine Bearbeitung von Schnitt zu Schnitt konsistent ist.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508128?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508158?captions=ger&quality=12&learn=on&hidetitle=true)
