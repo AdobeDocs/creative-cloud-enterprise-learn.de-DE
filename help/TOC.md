@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '976'
+source-wordcount: '1021'
 ht-degree: 3%
 ---
 
@@ -24,12 +24,17 @@ ht-degree: 3%
     + [Übersicht](cce/ai-tutorials/overview-ai-tutorials.md)
     + [Eine Vektorgrafik in einen beliebigen Winkel umwandeln, ohne sie neu zeichnen zu müssen](cce/ai-tutorials/turn-flat-vector-art.md)
     + [Nahtlose Vektormuster in Minuten statt Stunden](cce/ai-tutorials/seamless-vector.md)
+    + [Von der Skizze zum sauberen, editierbaren Vektor.](cce/ai-tutorials/sketch-to-clean.md)
     + [20 Wegbeschreibungen aus einer kurzen, vor dem Mittagessen](cce/ai-tutorials/one-brief.md)
     + [Vom kurzen zum Storyboard: Erkunde die Anweisungen für Videos vor der Produktion](cce/ai-tutorials/brief-to-storyboard.md)
     + [Schneller retuschieren und Originalpixel beibehalten](cce/ai-tutorials/retouch-faster.md)
     + [Vorgaben für konsistente Farben bei Aufnahmen erstellen.](cce/ai-tutorials/build-presets.md)
+    + [Fotos mit Generierungswerkzeugen optimieren.](cce/ai-tutorials/adapt.md)
+    + [Vektorgrafiken in ein InDesign-Layout verschieben und für die Weitergabe verpacken](cce/ai-tutorials/vector-to-layout.md)
     + [Fülle Lücken in deinem Schnitt: B-Roll-, Audio- und Clip-Clips, die zu früh enden](cce/ai-tutorials/fill-gaps.md)
     + [Schneller zum Rohschnitt](cce/ai-tutorials/rough-cut.md)
+    + [Abgleichen von Farben in mehreren Aufnahmen - keine Farbräder erforderlich](cce/ai-tutorials/match-color.md)
+    + [Neu in Adobe Premiere: Dialoge, Hintergrundgeräusche und Rauschen aufteilen.](cce/ai-tutorials/pull-noise.md)
   + Tutorials {#ccetutorials}
     + [Acrobat für Content-Ersteller](cce/acrobat-content-creators.md)
     + [Verbessern von CC-Workflows mit CC Libraries](cce/cc-workflows-cc-libraries.md)

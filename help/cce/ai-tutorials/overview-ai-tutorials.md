@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # Creative Cloud für Unternehmen - KI-Tutorials.
@@ -39,13 +39,23 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="Von der Skizze zum sauberen, editierbaren Vektor." src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>Von der Skizze zum sauberen, bearbeitbaren Vektor</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie eine grobe Skizze in Illustrator in eine bearbeitbare Vektorgrafik umwandeln</em>
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="Vektorgrafiken in ein InDesign-Layout verschieben und für die Weitergabe verpacken" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>Vektorgrafiken in ein InDesign-Layout verschieben und für die Übergabe verpacken</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie ein Drucklayout überprüfen, indem Sie den AI-Assistenten in InDesign </em> fragen.
     <br>
   </td>
 </tr>
@@ -113,8 +123,13 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="Fotos mit Generierungswerkzeugen optimieren." src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>Bereinigen und Anpassen eines Bildes mit generativen Tools</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie die Erweiterungen "Generative Erweiterung" und "Generative Füllung" verwenden können, um Ihre Ideen zu verbessern</em>
     <br>
   </td>
   <td>
@@ -144,22 +159,33 @@ Entdecke Tutorials, die dir helfen können, Ideen zu entdecken, Inhalte zu erste
       <img alt="Schneller zum Rohschnitt" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>Schneller zum Rohschnitt</strong></a>
+   <a href="rough-cut.md"><strong>Schneller zum Rohschnitt</strong></a>
     </div>
     <em>Erfahren Sie, wie Sie in Premiere einen Rohschnitt aus Interviews und B-Roll-Material erstellen können, ohne jeden Clip zu scrubben</em>
     <br>
   </td>
   <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="Abgleichen von Farben in mehreren Aufnahmen - keine Farbräder erforderlich" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>Farben in mehreren Aufnahmen abgleichen - keine Farbräder erforderlich</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie unterschiedlich beleuchtete Aufnahmen so aussehen lassen, als gehörten sie zu derselben Bearbeitung</em>
     <br>
   </td>
-  <td>
-    <img alt="Spacer" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Neu in Adobe Premiere: Dialoge, Hintergrundgeräusche und Rauschen aufteilen." src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Neu in Adobe Premiere: Dialoge, Hintergrundgeräusche und Rauschen auseinander ziehen</strong></a>
+    </div>
+    <em>Erfahren Sie, wie Sie den Dialog retten können, indem Sie die Audiospur auseinander ziehen</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 
