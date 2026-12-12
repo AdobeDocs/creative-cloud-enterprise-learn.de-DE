@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Erwecke deinen Text zum Leben - mit Elementen von Adobe [!DNL Stock] und Animationsstilen aus After Effects.
 
->[!VIDEO](https://video.tv.adobe.com/v/331807?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509302?captions=ger&hidetitle=true)

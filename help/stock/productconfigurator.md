@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Nutzen Sie die Möglichkeiten der Interaktivität, Animation und bearbeitbaren Grafiken von Adobe [!DNL Stock], um Finanzinformationen visuell darzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509519?captions=ger&hidetitle=true)

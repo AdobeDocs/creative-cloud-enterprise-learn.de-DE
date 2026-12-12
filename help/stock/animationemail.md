@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Unterstützen Sie Ihre E-Mails mit Stopp-Action-Animation für Adobe [!DNL Stock] und Photoshop.
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509482?captions=ger&hidetitle=true)
