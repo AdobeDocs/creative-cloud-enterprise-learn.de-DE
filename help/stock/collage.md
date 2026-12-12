@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Poster, die neugierig machen. Suchen Sie in Adobe [!DNL Stock] nach passenden Bildern, und entwerfen Sie in Adobe Illustrator eine Collage mit einem auffälligen 3D-Effekt.
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509293?captions=ger&hidetitle=true)

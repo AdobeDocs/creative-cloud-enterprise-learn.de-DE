@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Passen Sie Vektorgrafiken von Adobe [!DNL Stock] an, um eine abkühlende Lade-Bildschirmanimation für eine mobile App zu erstellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509437?captions=ger&hidetitle=true)

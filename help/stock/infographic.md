@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Kombinieren Sie verschiedene Assets von Adobe [!DNL Stock], um Richtlinien in Form von visuell überzeugenden Infografiken zu kommunizieren.
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509509?captions=ger&hidetitle=true)

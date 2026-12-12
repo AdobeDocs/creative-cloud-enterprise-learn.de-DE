@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Animieren Sie Ihre Newslettergrafiken mit bearbeitbaren Vektoren für den Adobe [!DNL Stock].
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509410?captions=ger&hidetitle=true)

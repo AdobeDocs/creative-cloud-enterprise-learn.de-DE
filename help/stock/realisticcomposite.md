@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Bringen Sie zwei großartige Adobe [!DNL Stock]-Fotos zusammen, um Personen in Ihre Social-Media-Posts zu ziehen.
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509464?captions=ger&hidetitle=true)
